@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VVCE Pulse Survey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎓 VVCE Pulse</h1>
+  <p>Student Rating Survey (1 = Poor, 5 = Excellent)</p>
+
+  <label>Department</label>
+  <select id="dept">
+    <option>CSE</option>
+    <option>ISE</option>
+    <option>ECE</option>
+    <option>EEE</option>
+    <option>ME</option>
+    <option>Civil</option>
+  </select>
+
+  <label>Teaching Quality (1–5)</label>
+  <input type="number" id="teaching" min="1" max="5">
+
+  <label>Campus Facilities (1–5)</label>
+  <input type="number" id="facilities" min="1" max="5">
+
+  <label>Ragging-Free Environment (1–5)</label>
+  <input type="number" id="ragging" min="1" max="5">
+
+  <label>Student Support System (1–5)</label>
+  <input type="number" id="support" min="1" max="5">
+
+  <label>Overall College Rating (1–5)</label>
+  <input type="number" id="overall" min="1" max="5">
+
+  <button onclick="submitSurvey()">Submit Rating</button>
+
+  <h2>📊 Average Ratings</h2>
+  <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
